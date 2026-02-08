@@ -1,0 +1,153 @@
+body {
+  font-family: sans-serif;
+  padding: 0;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.custom-nav {
+  background: #fff;
+
+  /* padding: px 0; */
+}
+
+.nav-center {
+  gap: 35px;
+}
+
+.nav-btn {
+  margin-right: 0;
+  background-color: #006d6b;
+  border-radius: 5rem;
+}
+
+.firstBox {
+  padding: 4rem 0;
+}
+.firstBox img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.main-img {
+  max-width: 100%;
+
+  height: auto;
+}
+.interducing {
+  margin-right: 20px;
+}
+.interducing span,
+.interducing h2 {
+  line-height: 2.5;
+}
+.interducingBtn button {
+  padding: 0.5rem 1rem;
+
+  border-radius: 20px;
+
+  border: none;
+  color: #006d6b;
+}
+
+.interducingBtn .dark {
+  background: #006d6b;
+
+  color: #fff;
+}
+.secondBoxContent p {
+  margin-right: 0;
+}
+.secondBoxContent a {
+  cursor: pointer;
+  color: #006d6b;
+}
+.secondBoxContentlists {
+  margin-top: 2rem;
+}
+.thirdBoxContainer {
+  padding: 0;
+}
+.thirdBox {
+  margin-top: 5rem;
+}
+.thirdBox h2,
+p {
+  margin-right: 5rem;
+}
+.thirdBox ul {
+  margin: 0.5rem 5rem 5rem 0;
+}
+thirdBox .box img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.box {
+  padding: 1.5rem;
+}
+.box img {
+  width: 85%;
+
+  height: auto;
+}
+
+.forthBoxRightImg {
+  width: 80%;
+  object-fit: cover;
+  height: auto;
+  margin-right: 5rem;
+}
+.forthBoxDisc {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 2rem 5rem 1rem 0;
+}
+.forthBox h3,
+p {
+  margin: 1rem 5rem 1rem 0;
+  text-wrap: inherit;
+}
+
+.forthBoxLeftDown1,
+.forthBoxLeftDown2 {
+  display: flex;
+  justify-content: space-around;
+}
+.forthBoxLeftDown1 img,
+.forthBoxLeftDown2 img {
+  width: 30%;
+  height: 100px;
+  object-fit: cover;
+  margin-right: 0;
+}
+footer {
+  padding: 5rem 0;
+  background-color: #006d6b;
+  display: flex;
+  margin-top: 5rem;
+}
+.footerRight {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 50%;
+  align-items: center;
+}
+.footerLeft {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 50%;
+  align-items: center;
+  line-height: 20px;
+}
+.footerRightDiv {
+  margin-bottom: 60px;
+}
+.footerIntroduce {
+  display: flex;
+  margin-left: 9.5rem;
+}
